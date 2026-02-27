@@ -1,0 +1,10 @@
+{
+  "name": "threejs-2d-shooter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple 2D shooter game built with Three.js and an orthographic camera.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
+
