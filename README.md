@@ -23,6 +23,14 @@ A minimal top-down 2D shooter built with **Three.js** using an orthographic came
 
 > The game is loaded as an ES module and pulls Three.js directly from a CDN, so there are no runtime dependencies to install locally.
 
+### Deploy to GitHub Pages
+
+A GitHub Actions workflow (`.github/workflows/deploy.yml`) deploys the game to GitHub Pages on every push to `main`. To enable it:
+
+1. In your repo, go to **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow from the **Actions** tab). The game will be live at `https://<username>.github.io/2d-game/`.
+
 ### Controls
 
 - **Move**: `WASD` or Arrow keys  
